@@ -1,0 +1,2 @@
+dotnet ef migrations add NAME --project ./DAL/DAL.csproj --startup-project ./WebApp/WebApp.csproj
+dotnet ef database update --project ./DAL/DAL.csproj --startup-project ./WebApp/WebApp.csproj
