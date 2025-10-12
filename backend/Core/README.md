@@ -1,0 +1,3 @@
+# CosmosGame.Сore
+
+Ядро проекта
